@@ -58,11 +58,20 @@ nix-env -i $(realpath result)
 nix run github:elinvention/efiboots
 ```
 
-## Usage
+## Usage (Works on Ubuntu-studio 24.xx)
 
-```
-$ efiboots
-```
+1.git clone https://github.com/TEchGlyphs/efiboots
+
+2  $ cd efibootmgr-gui/
+
+3.  mi73n@Techglyphs:~/efibootmgr-gui$ python3 efibootmgr_gui.py
+
+
+Note : These changes are wriiten to EFI NVRAM !!!!(Please be very careful)
+
+
+
+
 
 If the program is unable to correctly auto-detect the ESP (EFI System Partition)
 you can manually pass --disk and --part like this (assuming ESP is on /dev/sda1):
